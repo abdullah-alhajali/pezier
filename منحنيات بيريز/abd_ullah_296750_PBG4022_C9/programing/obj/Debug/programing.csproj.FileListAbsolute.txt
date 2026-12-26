@@ -1,0 +1,10 @@
+C:\Users\DELL\source\repos\programing\programing\bin\Debug\programing.exe.config
+C:\Users\DELL\source\repos\programing\programing\bin\Debug\programing.exe
+C:\Users\DELL\source\repos\programing\programing\bin\Debug\programing.pdb
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.Form1.resources
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.Properties.Resources.resources
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.exe
+C:\Users\DELL\source\repos\programing\programing\obj\Debug\programing.pdb
